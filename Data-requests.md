@@ -116,7 +116,7 @@ You can insert your own data like this:
 }
 ```
 
-Notice that the `sensors` parameter is a list, so you can insert multiple documents at once.
+Notice that the `sensors` parameter is a list, so you can insert multiple documents at once. For the structure of a sensor, look into the wiki page "Database structure".
 
 ### Modify data
 
