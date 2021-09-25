@@ -19,7 +19,8 @@ If you do not specify the ID or MongoDB can't find it, a new node will be create
     "address": "http://some.ip.here",
     "lat": 43,
     "lon": 43,
-    "subscribed": true
+    "subscribed": true,
+    "ownNode": true
   }
 }
 ```
