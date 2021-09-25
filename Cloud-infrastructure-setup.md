@@ -48,7 +48,10 @@ There are multiple ways to access VM instances. The fastest and most convenient 
 You can also use the cloud shell to ssh inside your browser, or do it manually by using ssh:
 
 ```
-ssh -L 8080 :ip : 8080 username@ip
+ssh -L 8080:ip:8080 username@ip
 ```
 
+## Port forwarding
+
+With gcloud, you can use `gcloud compute ssh --project=project_name  INSTANCE_NAME -- -NL 8080:localhost:8080 to forward the OpenFaaS UI and function namespace to your local machine. For regular ssh, see above.
 
