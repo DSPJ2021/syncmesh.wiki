@@ -55,4 +55,7 @@ Deleting works by just specifying the ID:
 
 ## Fetching Nodes
 
-You can also fetch the array of all saved nodes with a simple `{"meta_type": "get"}`.
+You can also fetch the array of all saved nodes with a simple:
+```json
+{"meta_type": "get"}
+```
