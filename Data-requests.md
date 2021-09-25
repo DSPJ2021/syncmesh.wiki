@@ -90,6 +90,16 @@ Aggregation queries combine the data into average values. For this, we use `sens
 }
 ```
 
+The result will look like this:
+
+```json
+{
+  "average_humidity": 48.17521146522349,
+  "average_temperature": 25.425487457020832,
+  "average_pressure": 94973.26202117185
+}
+```
+
 ## Mutations
 
 With syncmesh, it is also possible to create, modify existing, or delete sensor data entries.
