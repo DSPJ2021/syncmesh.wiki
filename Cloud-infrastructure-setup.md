@@ -9,7 +9,15 @@ Shown by [this tutorial](https://learn.hashicorp.com/tutorials/terraform/google-
 1. Create a new google cloud project. Make sure to change the project ID to yours in `variables.tf` (line 3).
 2. Create a service account and a service account key. The details are outlined in the link above.
 3. Copy or move the downloaded key to the `infrastructure` folder, and change the name to `credentials.json`
-4. Add the following permissions in google cloud IAM to your service account: "Resources Admin", "Storage Admin", "BigQuery Admin", "Project IAM Admin", "Service Usage Admin", "Compute Network Admin", "Editor", "Logging Admin"
+4. Add the following permissions in google cloud IAM to your service account: 
+   * "Resources Admin"
+   * "Storage Admin"
+   * "BigQuery Admin"
+   * "Project IAM Admin"
+   * "Service Usage Admin"
+   * "Compute Network Admin"
+   * "Editor"
+   * "Logging Admin"
 
 After this, you have the necessary steps completed to start using the actual setup script.
 
