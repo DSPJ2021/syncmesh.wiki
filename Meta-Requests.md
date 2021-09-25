@@ -29,14 +29,17 @@ If you want to update instead of creating, specify the relevant parameters and t
 ```json
 {
   "meta_type": "update",
-  "id": "document_id_here",
+  "id": "614f2c3cd9b5863f8ec035b1",
   "node": {
-    "address": "http://some.ip.here",
-    "lat": 123
+    "address": "http://some.ip.here/",
+    "lon": 41,
+    "subscribed": true,
+    "lat": 42,
+    "ownNode": false
   }
 }
 ```
-It is important you pass all parameters when updating the node, otherwise those not mentioned get set to 0/false/"".
+It is important you pass all parameters when updating the node, otherwise, those not mentioned get set to 0/false/"". The id in the example above is just an example hex value.
 
 ## Deleting Nodes
 
