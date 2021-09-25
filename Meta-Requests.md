@@ -36,6 +36,7 @@ If you want to update instead of creating, specify the relevant parameters and t
   }
 }
 ```
+It is important you pass all parameters when updating the node, otherwise those not mentioned get set to 0/false/"".
 
 ## Deleting Nodes
 
