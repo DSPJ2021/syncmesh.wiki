@@ -19,7 +19,7 @@ Finally, you can access both the dashboard and your function by port forwarding 
 
 `kubectl port-forward svc/gateway -n openfaas 8080:8080`
 
-You can also use an app like [kube-forwarder](https://www.electronjs.org/apps/kube-forwarder) if you like doing in an external application more.
+You can also use an app like [kube-forwarder](https://www.electronjs.org/apps/kube-forwarder) if you like doing it inside an external application more.
 
 Similarly, do the same with the mongoDB instance if you have a listener:
 
