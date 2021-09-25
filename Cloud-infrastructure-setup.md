@@ -53,5 +53,9 @@ ssh -L 8080:ip:8080 username@ip
 
 ## Port forwarding
 
-With gcloud, you can use `gcloud compute ssh --project=project_name  INSTANCE_NAME -- -NL 8080:localhost:8080` to forward the OpenFaaS UI and function namespace to your local machine. For regular ssh, see above.
+With gcloud, you can use 
+```
+gcloud compute ssh --project=project_name  INSTANCE_NAME -- -NL 8080:localhost:8080
+```
+to forward the OpenFaaS UI and function namespace to your local machine. For regular ssh, see above.
 
