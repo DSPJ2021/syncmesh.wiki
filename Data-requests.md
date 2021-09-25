@@ -89,3 +89,55 @@ Aggregation queries combine the data into average values. For this, we use `sens
   "request_type": "aggregate"
 }
 ```
+
+## Mutations
+
+With syncmesh, it is also possible to create, modify existing, or delete sensor data entries.
+
+### Insert data
+
+You can insert your own data like this:
+
+```json
+{
+  "query": "mutation{addSensors(sensors: [{pressure: 1, temperature: 2, humidity: 23, lat: 23.123, lon: 23.232, timestamp: \"2017-06-26T00:00:00Z\"}])}",
+  "database": "syncmesh",
+  "collection": "sensor_data"
+}
+```
+
+Notice that the `sensors` parameter is a list, so you can insert multiple documents at once.
+
+### Modify data
+
+An update operation is similar to create, but with only one document at once and a specified `_id`:
+
+```json
+{
+  "query": "mutation{update(_id: \"1\", sensor: {pressure: 1, temperature: 2, humidity: 23, lat: 23.123, lon: 23.232, timestamp: \"2017-06-26T00:00:00Z\"}){temperature}}",
+  "database": "syncmesh",
+  "collection": "sensor_data"
+}
+```
+
+### Delete data
+
+Here's how you delete an entry. You only need to specify the document ID and some return param, as a requirement by GraphQL:
+
+```json
+{
+  "query": "mutation{deleteSensor(_id: \"60e0666c6f1faa4d3821e3a0\"){temperature}}",
+  "database": "syncmesh",
+  "collection": "sensor_data"
+}
+```
+
+You can also delete sensors in a time range. Both the start time and end time are required parameters in this case:
+
+```json
+{
+  "query": "mutation{deleteInTimeRange(start_time: \"2017-06-26T00:00:00Z\", end_time: \"2017-07-02T00:00:00Z\")}",
+  "database": "syncmesh",
+  "collection": "sensor_data"
+}
+```
