@@ -40,3 +40,15 @@ Use any of these files to perform a terraform apply and deploy the scenario:
 * 3 syncmesh nodes - `experiment-3-syncmesh.tfvars`
 * 3 baseline instances - `experiment-3-baseline.tfvars`
 * 3 advanced MongoDB nodes - `experiment-3-advanced-mongo.tfvars`
+
+## Accessing the nodes/instances
+
+There are multiple ways to access VM instances. The fastest and most convenient one is to ssh into it. If you have installed gcloud as recommended above, [follow this tutorial](https://cloud.google.com/compute/docs/instances/connecting-to-instance#gcloud) to connect to a VM.
+
+You can also use the cloud shell to ssh inside your browser, or do it manually by using ssh:
+
+```
+ssh -L 8080 :ip : 8080 username@ip
+```
+
+
