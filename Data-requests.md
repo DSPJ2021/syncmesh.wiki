@@ -152,9 +152,9 @@ You can also delete sensors in a time range. Both the start time and end time ar
 }
 ```
 
-### Other queries
+## Other queries
 
-#### Document estimate
+### Document estimate
 
 You can get a (good) fast estimate of how many documents are in your collection by using: 
 ```json
