@@ -32,3 +32,11 @@ terraform apply -var-file ./experiment-3-baseline.tfvars
 ## Teardown
 
 To teardown all resources, use `terraform destroy`
+
+## Available scenarios and setup scripts
+
+Use any of these files to perform a terraform apply and deploy the scenario:
+
+* 3 syncmesh nodes - `experiment-3-syncmesh.tfvars`
+* 3 baseline instances - `experiment-3-baseline.tfvars`
+* 3 advanced MongoDB nodes - `experiment-3-advanced-mongo.tfvars`
