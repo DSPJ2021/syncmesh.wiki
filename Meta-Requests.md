@@ -8,7 +8,7 @@ A meta request has the following parameters:
 * `"id"`: specifies the relevant Node ID. Optional, only relevant for "update" or "delete"
 * `"node"`: the node json object to modify/create. Optional, only relevant for "update"
 
-#### Updating or creating new node entries
+## Updating or creating new node entries
 
 If you do not specify the ID or MongoDB can't find it, a new node will be created:
 
@@ -37,7 +37,7 @@ If you want to update instead of creating, specify the relevant parameters and t
 }
 ```
 
-### Deleting Nodes
+## Deleting Nodes
 
 Deleting works by just specifying the ID:
 
@@ -48,6 +48,6 @@ Deleting works by just specifying the ID:
 }
 ```
 
-### Fetching Nodes
+## Fetching Nodes
 
 You can also fetch the array of all saved nodes with a simple `{"meta_type": "get"}`.
