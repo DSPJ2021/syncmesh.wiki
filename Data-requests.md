@@ -154,6 +154,8 @@ You can also delete sensors in a time range. Both the start time and end time ar
 }
 ```
 
+This mutation returns the number of deleted documents, for example `"deleteInTimeRange": 3`.
+
 ## Other queries
 
 ### Document estimate
