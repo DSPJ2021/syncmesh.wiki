@@ -116,7 +116,7 @@ You can insert your own data like this:
 }
 ```
 
-Notice that the `sensors` parameter is a list, so you can insert multiple documents at once. For the structure of a sensor, look into the wiki page "Database structure".
+Notice that the `sensors` parameter is a list, so you can insert multiple documents at once. For the structure of a sensor, look into the wiki page "Database structure". The mutation will return the object IDs of the created documents.
 
 ### Modify data
 
@@ -129,6 +129,8 @@ An update operation is similar to create, but with only one document at once and
   "collection": "sensor_data"
 }
 ```
+
+Depending on what you specify as the return parameters (in the example above, it is temperature), the return object of the query will contain this value before the update. so if you changed the temperature from 23 to 99, the return will contain `"temperature": 23`.
 
 ### Delete data
 
