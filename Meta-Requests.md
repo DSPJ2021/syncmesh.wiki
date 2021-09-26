@@ -36,7 +36,7 @@ If you want to update instead of creating, specify the relevant parameters and t
     "lon": 41,
     "subscribed": true,
     "lat": 42,
-    "ownNode": false
+    "own_node": false
   }
 }
 ```
