@@ -20,7 +20,7 @@ If you do not specify the ID or MongoDB can't find it, a new node will be create
     "lat": 43,
     "lon": 43,
     "subscribed": true,
-    "ownNode": true
+    "own_node": true
   }
 }
 ```
