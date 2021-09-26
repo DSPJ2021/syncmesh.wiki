@@ -69,5 +69,5 @@ to forward the OpenFaaS UI and function namespace to your local machine. For reg
 
 To forward the connected MongoDB instance, use the port `27017` and the internal IP of the node instead of localhost:
 ```
-gcloud compute ssh experiment-syncmesh-with-latency-3-node-instance-1 -- -NL 27017:internal_ip_here:27017
+gcloud compute ssh INSTANCE_NAME -- -NL 27017:internal_ip_here:27017
 ```
