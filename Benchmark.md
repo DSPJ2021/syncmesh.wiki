@@ -1,7 +1,7 @@
 This page briefly summarizes each system that is included in the Benchmark. All of the scenarios simulate an IoT network of data collecting nodes. For our experiments, we used weather data. Each node, therefore, simulates a sensor that collects weather data, e.g. temperature, pressure, humidity.
 
 ## Baseline
-The baseline scenario consists of a central mongo DB instance, to which the sensor node sends the measurement data. From the central instance, the data can then be aggregated.
+The baseline scenario consists of a central mongo DB instance, to which the sensor node sends the measurement data. From the central instance, the data can then be queried by the client.
 
 ## Advanced
 In the advanced MongoDB system, a shared MongoDB was set up following the step in [MongoDB Documentation - "Deploy a Sharded Cluster"](https://docs.mongodb.com/manual/tutorial/deploy-shard-cluster/). MongoDB requires that Replication sets are set up for each node and the configuration server. [Replication sets](https://docs.mongodb.com/manual/replication/) are grouped instances, which contain the same data and therefore provide fault tolerance. 
