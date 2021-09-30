@@ -2,6 +2,7 @@ This page briefly summarizes each system that is included in the Benchmark. All 
 
 ## Baseline
 The baseline scenario consists of a central mongo DB instance, to which the sensor node sends the measurement data. From the central instance, the data can then be queried by the client.
+
 ![](https://github.com/DSPJ2021/syncmesh/raw/main/docs/baseline.png)
 
 ## Advanced
@@ -12,5 +13,7 @@ As in the Baseline scenario, each sensor node receives data, but in the advanced
 ![](https://github.com/DSPJ2021/syncmesh/raw/main/docs/advanced.png)
 
 ## Syncmesh
+
 ![](https://github.com/DSPJ2021/syncmesh/raw/main/docs/syncmesh.png)
+
 Read more about it on its [own wiki page](https://github.com/DSPJ2021/syncmesh/wiki/Data-requests)
