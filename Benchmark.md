@@ -9,3 +9,5 @@ For this scenario, the configuration server and the sensor nodes were simulated 
 As in the Baseline scenario, each sensor node receives data, but in the advanced scenario, we import the data into the sharded MongoDB instance on each node. The data then gets synched by MongoDB and can be queried from a central mongos instance, which is connected to all nodes and the configuration server.
 
 ## Syncmesh
+
+Read more about it on its [own wiki page](https://github.com/DSPJ2021/syncmesh/wiki/Data-requests)
