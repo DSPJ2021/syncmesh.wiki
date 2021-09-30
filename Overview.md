@@ -1,6 +1,4 @@
-Welcome to the syncmesh wiki!
-
-Here you will find all kinds of information regarding the setup, usage and evaluation of the syncmesh distributed storage project.
+Here you find all kinds of information regarding the setup, usage and evaluation of the syncmesh distributed storage project.
 
 Some things to start out: 
 If you want to deploy syncmesh, you can do so locally to just test the function, or in an cloud environment. Both have tutorials in "Local setup" and "Cloud infrastructure" subsequently.
