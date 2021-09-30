@@ -1,4 +1,4 @@
-This page briefly summarizes each system that is included in the Benchmark. All of the scenarios simulate an IoT network of data collecting nodes. For our experiments, we used weather data. Each node, therefore, simulates a sensor that collects weather data, e.g. temperature, humidity.
+This page briefly summarizes each system that is included in the Benchmark. All of the scenarios simulate an IoT network of data collecting nodes. For our experiments, we used weather data. Each node, therefore, simulates a sensor that collects weather data, e.g. temperature, pressure, humidity.
 
 ## Baseline
 The baseline scenario consists of a central mongo DB instance, to which the sensor node sends the measurement data. From the central instance, the data can then be aggregated.
