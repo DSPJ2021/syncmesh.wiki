@@ -2,8 +2,10 @@ This page briefly summarizes each system that is included in the Benchmark. All 
 
 ## Baseline
 The baseline scenario consists of a central mongo DB instance, to which the sensor node sends the measurement data. From the central instance, the data can then be queried by the client.
+<p align="center">
+  <img src="https://github.com/DSPJ2021/syncmesh/raw/main/docs/baseline.png" />
+</p>
 
-![](https://github.com/DSPJ2021/syncmesh/raw/main/docs/baseline.png)
 
 ## Advanced
 In the advanced MongoDB system, a shared MongoDB was set up following the step in [MongoDB Documentation - "Deploy a Sharded Cluster"](https://docs.mongodb.com/manual/tutorial/deploy-shard-cluster/). MongoDB requires that Replication sets are set up for each node and the configuration server. [Replication sets](https://docs.mongodb.com/manual/replication/) are grouped instances, which contain the same data and therefore provide fault tolerance. 
