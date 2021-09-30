@@ -36,6 +36,7 @@ this will deploy a set of instances and resources. After this, you can use the s
 ```bash
 terraform apply -var-file ./experiment-3-baseline.tfvars
 ```
+If you need inspiration or we might have forgotten something have a look at a [working action](https://github.com/DSPJ2021/syncmesh/blob/main/.github/workflows/evaluation.yml)
 
 ## Teardown
 
