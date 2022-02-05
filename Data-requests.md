@@ -23,7 +23,7 @@ An example query for a specific time range with a limit of 10 documents:
 
 ```json
 {
-  "query": "{sensors(limit: 10, start_time: \"2017-06-26T00:00:00Z\", end_time: \"2017-07-01T00:00:00Z\"){temperature humidity timestamp}}",
+  "query": "{sensors(limit: 10, start_time: \"2017-07-30T00:00:00Z\", end_time: \"2017-07-31T00:00:00Z\"){temperature humidity timestamp}}",
   "database": "syncmesh",
   "collection": "sensor_data",
   "request_type": "collect"
@@ -166,4 +166,18 @@ You can get a (good) fast estimate of how many documents are in your collection 
   "query": "{docEstimate}",
   "request_type": "collect"
 }
+```
+
+### Self Deploying Functions
+
+```json
+  {
+    "query": "{sensors(start_time: \"2017-07-30T00:00:00Z\", end_time: \"2017-07-31T00:00:00Z\"){temperature humidity timestamp}}",
+    "database": "syncmesh",
+    "collection": "sensor_data",
+    "request_type": "collect",
+    "external_functions_name": ["echoit"],
+    "deploy_function_image": "ghcr.io/openfaas/alpine:latest",
+    "password": "lxw92pNSyKfHJAAx7vezLzkLnwkA9eqyMM58TRMF1CIyMN36YuDGkJwfvqhqln8"
+  },
 ```
